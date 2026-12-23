@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 754" width="960" height="754" role="img" aria-labelledby="title desc" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Inspect 34 club members, then optionally train a GCN with four labels and score the other 30.</title>
+  <desc id="desc">The graph has 78 friendships. Highlighted nodes 0, 4, 8 and 24 supply the only training labels. NetworkX inspection runs first. Optional graph convolution uses every member’s features and edges but keeps 30 labels out of the loss.</desc>
+  <rect x="1" y="1" width="958" height="752" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <rect x="275" y="24" width="410" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="503" y="61" font-size="25" font-weight="700" text-anchor="middle" fill="#10213a">Karate Club graph</text>
+  <path d="M314.0 67v-9q0 -7 -10 -7v-7" stroke="#227b80" stroke-width="3" fill="none"/>
+  <circle cx="304" cy="42" r="4" fill="#227b80" stroke="none" stroke-width="2.5"/>
+  <path d="M314.0 67v-9q0 -7 10 -7v-7" stroke="#227b80" stroke-width="3" fill="none"/>
+  <circle cx="324" cy="42" r="4" fill="#227b80" stroke="none" stroke-width="2.5"/>
+  <circle cx="314" cy="64" r="4" fill="#10213a" stroke="none" stroke-width="2.5"/>
+  <path d="M249 211L279 183" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L331 209" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L268 228" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L186 204" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L158 219" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L160 193" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L289 240" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L339 185" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L183 237" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L200 279" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L237 271" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L307 203" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L238 146" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L309 166" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L223 168" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M249 211L358 244" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M279 183L331 209" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M279 183L268 228" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M279 183L289 240" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M279 183L307 203" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M279 183L238 146" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M279 183L309 166" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M279 183L223 168" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M279 183L348 159" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M331 209L268 228" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M331 209L289 240" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M331 209L339 185" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M331 209L365 141" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M331 209L307 203" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M331 209L390 252" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M331 209L376 224" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M331 209L410 173" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M268 228L289 240" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M268 228L237 271" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M268 228L307 203" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M186 204L160 193" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M186 204L183 237" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M158 219L160 193" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M158 219L183 237" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M158 219L105 203" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M160 193L105 203" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M339 185L348 159" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M339 185L410 173" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M339 185L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M365 141L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M307 203L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M425 129L410 173" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M425 129L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M452 180L410 173" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M452 180L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M450 133L410 173" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M450 133L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M309 166L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M404 115L410 173" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M404 115L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M459 156L410 173" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M459 156L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M428 237L414 293" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M428 237L390 252" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M428 237L450 210" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M428 237L410 173" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M428 237L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M387 307L414 293" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M387 307L390 252" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M387 307L358 244" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M414 293L358 244" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M479 203L450 210" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M479 203L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M390 252L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M376 224L358 244" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M376 224L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M450 210L410 173" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M450 210L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M348 159L410 173" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M348 159L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M358 244L410 173" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M358 244L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <path d="M410 173L390 188" stroke="#396077" stroke-width="1.8" fill="none"/>
+  <circle cx="249" cy="211" r="12" fill="#101b2a" stroke="#57e0cb" stroke-width="1.6"/>
+  <circle cx="249" cy="211" r="7" fill="#57e0cb" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="279" cy="183" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="331" cy="209" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="268" cy="228" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="186" cy="204" r="12" fill="#101b2a" stroke="#57e0cb" stroke-width="1.6"/>
+  <circle cx="186" cy="204" r="7" fill="#57e0cb" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="158" cy="219" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="160" cy="193" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="289" cy="240" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="339" cy="185" r="12" fill="#101b2a" stroke="#57e0cb" stroke-width="1.6"/>
+  <circle cx="339" cy="185" r="7" fill="#57e0cb" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="365" cy="141" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="183" cy="237" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="200" cy="279" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="237" cy="271" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="307" cy="203" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="425" cy="129" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="452" cy="180" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="105" cy="203" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="238" cy="146" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="450" cy="133" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="309" cy="166" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="404" cy="115" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="223" cy="168" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="459" cy="156" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="428" cy="237" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="387" cy="307" r="12" fill="#101b2a" stroke="#57e0cb" stroke-width="1.6"/>
+  <circle cx="387" cy="307" r="7" fill="#57e0cb" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="414" cy="293" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="479" cy="203" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="390" cy="252" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="376" cy="224" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="450" cy="210" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="348" cy="159" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="358" cy="244" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="410" cy="173" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <circle cx="390" cy="188" r="5" fill="#8eb5ff" stroke="#101b2a" stroke-width="1.2"/>
+  <text x="702" y="151" font-size="27" font-weight="700" text-anchor="middle" fill="#8eb5ff">NetworkX inspection</text>
+  <text x="702" y="186" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">34 members · 78 friendships</text>
+  <text x="702" y="217" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">One connected component</text>
+  <circle cx="561" cy="262" r="8" fill="#57e0cb" stroke="none" stroke-width="2.5"/>
+  <text x="580" y="269" font-size="20" font-weight="600" text-anchor="start" fill="#57e0cb">4 training labels</text>
+  <circle cx="561" cy="296" r="6" fill="#8eb5ff" stroke="none" stroke-width="2.5"/>
+  <text x="580" y="303" font-size="20" font-weight="600" text-anchor="start" fill="#8eb5ff">30 held-out labels</text>
+  <path d="M70 343H890" stroke="#304157" stroke-width="2" fill="none"/>
+  <text x="480" y="389" font-size="27" font-weight="700" text-anchor="middle" fill="#f1f5fc">Optional training</text>
+  <text x="480" y="420" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Two graph convolution layers use every member’s features and edges.</text>
+  <path d="M436 437 V451 Q436 463 422 463 H259 Q245 463 245 475 V480" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(245 490)"/>
+  <path d="M524 437 V451 Q524 463 538 463 H701 Q715 463 715 475 V480" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(715 490)"/>
+  <rect x="48.5" y="494" width="393" height="82" rx="15" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <text x="245" y="527" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Train on four labels</text>
+  <text x="245" y="555" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Nodes 0, 4, 8 and 24</text>
+  <rect x="518.5" y="494" width="393" height="82" rx="15" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="715" y="527" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Hold out 30 labels</text>
+  <text x="715" y="555" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Keep them out of the loss.</text>
+  <path d="M245 576 V595 Q245 609 260 609 H395 Q410 609 410 623 V632" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(410 642)"/>
+  <path d="M715 576 V595 Q715 609 700 609 H565 Q550 609 550 623 V632" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(550 642)"/>
+  <text x="157" y="610" font-size="19" font-weight="600" text-anchor="middle" fill="#57e0cb">Predictions</text>
+  <text x="803" y="610" font-size="19" font-weight="600" text-anchor="middle" fill="#8eb5ff">True classes</text>
+  <rect x="208" y="645" width="544" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="503" y="682" font-size="24" font-weight="700" text-anchor="middle" fill="#10213a">Score the held-out members once</text>
+  <circle cx="247" cy="674" r="15" fill="#247e76" stroke="none" stroke-width="2.5"/>
+  <path d="M240.0 674l5 5 10 -11" stroke="#f1f5fc" stroke-width="3" fill="none"/>
+  <text x="480" y="733" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Export inspection and training results as text or JSON.</text>
+</svg>
