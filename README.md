@@ -25,21 +25,7 @@ The default command inspects the graph. Add `--json` to either mode for
 machine-readable output including degrees, mask membership and, when trained,
 predicted classes. Arrays ending in `_by_node` use zero-based node IDs as indices.
 
-```mermaid
-flowchart LR
-    A[KarateClub] --> B[First graph]
-    B --> C[NetworkX inspection]
-    B --> D[Features and edges]
-    B --> E[Four training labels]
-    D --> F[Two GCN layers]
-    E -->|Cross entropy| F
-    F --> G[Final predictions]
-    B --> H[Thirty held-out labels]
-    H --> I[Score once]
-    G --> I
-    C --> J[Text or JSON]
-    I --> J
-```
+![Inspect 34 club members, then optionally train a GCN with four labels and score the other 30.](docs/architecture.svg)
 
 ## Reading the results
 
